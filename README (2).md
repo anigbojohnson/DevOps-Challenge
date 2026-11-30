@@ -32,6 +32,8 @@ Two tiers:
 
 An Application Load Balancer (ALB) in the public subnets is the only public entry point and serves the app over HTTPS.
 
+![Architecture](https://github.com/anigbojohnson/DevOps-Challenge/blob/main/architecture.png?raw=true)
+
 ### Request flow
 
 1. DNS resolves the domain to the ALB.
